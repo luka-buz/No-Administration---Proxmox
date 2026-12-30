@@ -1,4 +1,4 @@
-# No-Administration---Proxmox
+ASCII
 homelab/
 ├── README.md               # High-level overview, hardware, and architecture
 ├── docs/                   # Deep-dive guides, runbooks, and troubleshooting
